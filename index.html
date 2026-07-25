@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frozen Food Snacks</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f7f9fb;
+color:#333;
+line-height:1.7;
+}
+
+header{
+background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:#fff;
+padding:20px;
+}
+
+header h1{
+font-size:60px;
+}
+
+header p{
+font-size:22px;
+margin-top:15px;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:#ff7a00;
+color:#fff;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+}
+
+section{
+padding:80px 10%;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+margin-bottom:20px;
+color:#003366;
+}
+
+.subtitle{
+text-align:center;
+margin-bottom:50px;
+color:#666;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#ff6a00;
+margin-bottom:15px;
+}
+
+.product{
+background:#fff;
+padding:35px;
+border-radius:15px;
+margin-bottom:30px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.product h2{
+color:#003366;
+margin-bottom:15px;
+}
+
+.product ul{
+padding-left:20px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table th,table td{
+border:1px solid #ddd;
+padding:15px;
+}
+
+table th{
+background:#003366;
+color:white;
+}
+
+.faq{
+margin-bottom:20px;
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.06);
+}
+
+footer{
+background:#002244;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.contact{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.contact div{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:40px;
+}
+
+header p{
+font-size:18px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div>
+
+<h1>Premium Frozen Food Snacks</h1>
+
+<p>Freshly Prepared • Hygienically Packed • Quick to Cook • Delicious Every Time</p>
+
+<a href="#products" class="btn">Explore Products</a>
+
+</div>
+
+</header>
+
+<section>
+
+<h2 class="title">About Our Products</h2>
+
+<p class="subtitle">
+
+Our frozen snacks are prepared using premium ingredients and modern freezing technology that locks in freshness, flavor, and nutrition without preservatives. Every product is carefully processed in hygienic conditions to ensure consistent quality.
+
+</p>
+
+</section>
+
+<section style="background:white;">
+
+<h2 class="title">Why Customers Love Us</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Premium Ingredients</h3>
+<p>Only carefully selected vegetables, spices, flour, and ingredients are used.</p>
+</div>
+
+<div class="card">
+<h3>Hygienic Manufacturing</h3>
+<p>Prepared in clean facilities following strict food safety standards.</p>
+</div>
+
+<div class="card">
+<h3>Quick Cooking</h3>
+<p>Ready in minutes by frying, baking, or air frying.</p>
+</div>
+
+<div class="card">
+<h3>No Compromise on Taste</h3>
+<p>Authentic flavors with restaurant-quality taste.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="products">
+
+<h2 class="title">Our Product Range</h2>
+
+<div class="product">
+
+<h2>Vegetable Spring Rolls</h2>
+
+<p>
+
+Crispy rolls filled with fresh vegetables and authentic oriental seasoning. Perfect as a party starter or evening snack.
+
+</p>
+
+<ul>
+
+<li>Crunchy outer layer</li>
+
+<li>Loaded with vegetables</li>
+
+<li>Ready in 5–7 minutes</li>
+
+<li>Suitable for deep fry & air fryer</li>
+
+</ul>
+
+</div>
+
+<div class="product">
+
+<h2>Classic Samosa</h2>
+
+<p>
+
+Traditional triangular snack stuffed with spicy potato filling made using authentic Indian spices.
+
+</p>
+
+<ul>
+
+<li>Golden crispy texture</li>
+
+<li>Traditional homemade taste</li>
+
+<li>Perfect tea-time snack</li>
+
+<li>Cook directly from frozen</li>
+
+</ul>
+
+</div>
+
+<div class="product">
+
+<h2>Veg Cutlet</h2>
+
+<p>
+
+Healthy vegetable cutlets prepared with potatoes, peas, carrots and aromatic spices.
+
+</p>
+
+<ul>
+
+<li>Rich vegetable filling</li>
+
+<li>Excellent for burgers</li>
+
+<li>Ready within minutes</li>
+
+</ul>
+
+</div>
+
+<div class="product">
+
+<h2>Cheese Corn Nuggets</h2>
+
+<p>
+
+A delicious combination of creamy cheese and sweet corn coated in crispy crumbs.
+
+</p>
+
+<ul>
+
+<li>Kids' favorite</li>
+
+<li>Crispy outside</li>
+
+<li>Cheesy inside</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section style="background:white;">
+
+<h2 class="title">Cooking Instructions</h2>
+
+<table>
+
+<tr>
+
+<th>Method</th>
+
+<th>Time</th>
+
+<th>Temperature</th>
+
+</tr>
+
+<tr>
+
+<td>Deep Fry</td>
+
+<td>4-6 Minutes</td>
+
+<td>170-180°C</td>
+
+</tr>
+
+<tr>
+
+<td>Air Fry</td>
+
+<td>8-10 Minutes</td>
+
+<td>180°C</td>
+
+</tr>
+
+<tr>
+
+<td>Bake</td>
+
+<td>12-15 Minutes</td>
+
+<td>200°C</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section>
+
+<h2 class="title">Storage Information</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Keep Frozen</h3>
+
+<p>Always store below -18°C.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Do Not Refreeze</h3>
+
+<p>After thawing, do not freeze again.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Best Before</h3>
+
+<p>Consume before expiry date mentioned on pack.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section style="background:white;">
+
+<h2 class="title">Frequently Asked Questions</h2>
+
+<div class="faq">
+
+<h3>Are your products preservative free?</h3>
+
+<p>Yes. Products are frozen using modern freezing techniques to maintain freshness.</p>
+
+</div>
+
+<div class="faq">
+
+<h3>Can I cook them in an air fryer?</h3>
+
+<p>Absolutely. Air frying gives excellent crispiness with less oil.</p>
+
+</div>
+
+<div class="faq">
+
+<h3>How should I store them?</h3>
+
+<p>Keep frozen below -18°C until ready to cook.</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact">
+
+<div>
+
+<h3>Phone</h3>
+
+<p>+91 88003 55451</p>
+
+</div>
+
+<div>
+
+<h3>Email</h3>
+
+<p>sales@yourcompany.com</p>
+
+</div>
+
+<div>
+
+<h3>Business Hours</h3>
+
+<p>Monday – Saturday<br>9:00 AM – 7:00 PM</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Premium Frozen Food Snacks</h2>
+
+<p>Fresh Taste. Frozen Freshness. Trusted Quality.</p>
+
+<br>
+
+<p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
